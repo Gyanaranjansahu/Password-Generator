@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="file.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password-generator</title>
+</head>
+<body>
+    <div class="container">
+        <h1>Password Generator</h1>
+        <div class="logo">
+            <input type="text" id="input" disabled>
+        <span id="logo"><i class="fa-regular fa-copy"></i></span>
+        </div>
+        <br>
+        <input type="range" min="0" max="30" value="5" id="range">
+        <div class="number" >
+            <p>Password Length  : </p>
+           <span id="slider"></span>
+        </div>
+        <div class="number">
+            <label for="lower">Include Lowercase Letter(a-z)</label>
+            <input class="checkbox" type="checkbox" id="lower">
+        </div>
+        <div class="number">
+            <label for="upper">Include Uppercases Letter(A-Z)</label>
+            <input class="checkbox" type="checkbox" id="upper">
+
+        </div>
+        <div class="number">
+             <label for="number">Include Numbers(0-9)</label>
+            <input class="checkbox"  type="checkbox"  id="number">
+        </div>
+        <div class="number">
+             
+             <label for="symbol">Include Symbols(@-*)</label>
+            <input class="checkbox" type="checkbox" id="symbol" name="Include Symbols(@-*)" >
+        </div>
+        <button id="button">Generate Password</button>
+    </div>
+    <script src="file.js"></script>
+</body>
+</html>
